@@ -26,7 +26,7 @@ This roadmap is designed to take a learner from beginner to advanced Kubernetes 
 
 ## Key Training Links
 
-- Skillsoft Kubernetes: https://www.skillsoft.com/area/kubernetes-2bece4f5-8743-41e7-b355-45945edba7f4
+- Udemy - https://www.udemy.com/course/learn-kubernetes/
 - Introduction to Kubernetes: https://training.linuxfoundation.org/training/introduction-to-kubernetes/
 - Microsoft AKS Learning Path: https://learn.microsoft.com/training/paths/intro-to-kubernetes-on-azure/
 - KillerCoda Labs: https://killercoda.com/kubernetes
